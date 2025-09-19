@@ -1,0 +1,14 @@
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\Ejercicio8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\Ejercicio8.AssemblyInfoInputs.cache
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\Ejercicio8.AssemblyInfo.cs
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\Ejercicio8.csproj.CoreCompileInputs.cache
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\bin\Debug\net9.0\Ejercicio8.exe
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\bin\Debug\net9.0\Ejercicio8.deps.json
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\bin\Debug\net9.0\Ejercicio8.runtimeconfig.json
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\bin\Debug\net9.0\Ejercicio8.dll
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\bin\Debug\net9.0\Ejercicio8.pdb
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\Ejercicio8.dll
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\refint\Ejercicio8.dll
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\Ejercicio8.pdb
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\Ejercicio8.genruntimeconfig.cache
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\Ejercicio8\obj\Debug\net9.0\ref\Ejercicio8.dll

@@ -1,0 +1,4 @@
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\EjercicioCorregido3\obj\Debug\net9.0\EjercicioCorregido3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\EjercicioCorregido3\obj\Debug\net9.0\EjercicioCorregido3.AssemblyInfoInputs.cache
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\EjercicioCorregido3\obj\Debug\net9.0\EjercicioCorregido3.AssemblyInfo.cs
+C:\Users\alfre_kjp2af5\Documents\Prueba C#\EjercicioCorregido3\obj\Debug\net9.0\EjercicioCorregido3.csproj.CoreCompileInputs.cache
